@@ -1,16 +1,84 @@
-## Hi there 👋
+# 👋 Hi, I'm Masud Hossain
 
-<!--
-**engineermasud143/engineermasud143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Frontend+Web+Developer;Laravel+Developer;UI%2FUX+Enthusiast;Building+Modern+Web+Experiences" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=engineermasud143&label=Profile%20Views&color=00f7ff&style=for-the-badge" alt="Profile Views" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+I'm a passionate Web Developer who loves creating modern, responsive, and user-friendly websites.
+
+- 💻 Interested in Web Development.
+- 🌱 Currently learning Laravel and modern web technologies.
+- 🎨 Passionate about UI/UX and creative design.
+- 🛠️ Building websites and premium UI templates.
+- 🎯 Goal: Become a professional Full-Stack Developer.
+
+---
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,bootstrap,tailwind,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=engineermasud143&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engineermasud143&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=engineermasud143&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=engineermasud143&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Technology |
+|---|---|---|
+| School Management System | School management application | Laravel, MySQL |
+| NEXORA UI Kit | Premium E-commerce UI Kit | HTML, CSS, JavaScript |
+| MasudStudio | Personal portfolio | Laravel, DaisyUI |
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/engineermasud143">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Code. Create. Innovate. Repeat. ✨</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! 🚀
+</p>
