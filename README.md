@@ -51,7 +51,7 @@ I'm a passionate Web Developer who loves creating modern, responsive, and user-f
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=engineermasud143&theme=tokyo-night&hide_border=true"
+    src="https://ghchart.rshah.org/00f7ff/engineermasud143"
     alt="Masud's GitHub Contribution Graph"
     width="100%"/>
 </p>
